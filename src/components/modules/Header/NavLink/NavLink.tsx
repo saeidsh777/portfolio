@@ -15,7 +15,7 @@ export default function NavLink({
 
     return (
         <Link
-            className={`text-sm text-foreground  relative ${pathName === href && activeClass}`}
+            className={`text-sm text-foreground relative ${pathName === href && activeClass}`}
             href={href}
         >
             {title}
