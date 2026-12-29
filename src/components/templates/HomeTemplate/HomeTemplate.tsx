@@ -1,15 +1,18 @@
 import LineTitle from '@/components/modules/LineTitle/LineTitle';
 import HeroSection from './HeroSection/HeroSection';
 import InfoSection from './InfoSection/InfoSection';
+import SkilSection from './SkilSection/SkilSection';
 
 export default function HomeTemplate() {
     return (
-        <div className="px-4">
+        <div className="px-4 pb-16">
             <HeroSection />
 
-            <InfoSection/>
+            <InfoSection />
 
             <LineTitle title="Skills" />
+
+            <SkilSection />
         </div>
     );
 }
