@@ -11,7 +11,7 @@ export default function HomeTemplate() {
 
             <InfoSection />
 
-            <LineTitle title="Skills" />
+            <LineTitle title="Skills" id="skills" />
 
             <SkilSection />
 

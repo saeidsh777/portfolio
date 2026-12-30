@@ -1,4 +1,3 @@
-import Link from 'next/link';
 import { BiLogoGmail } from 'react-icons/bi';
 import { FaGithub, FaLinkedinIn, FaTelegramPlane } from 'react-icons/fa';
 import RouteName from './RouteName/RouteName';
@@ -11,36 +10,39 @@ export default function Aside() {
             </div>
 
             <div className="flex flex-col gap-4 text-foreground">
-                <Link
+                <a
                     href="https://linkedin.com/in/saeid-shojaei-a8724a233"
                     target="_blank"
+                    rel="noopener noreferrer"
                     className="hover:text-green transition-all"
                 >
                     <FaLinkedinIn className="text-2xl" />
-                </Link>
+                </a>
 
-                <Link
+                <a
                     href="https://github.com/saeidsh777"
                     target="_blank"
+                    rel="noopener noreferrer"
                     className="hover:text-green transition-all"
                 >
                     <FaGithub className="text-2xl" />
-                </Link>
+                </a>
 
-                <Link
+                <a
                     href="https://t.me/saeidshojaei777"
                     target="_blank"
+                    rel="noopener noreferrer"
                     className="hover:text-green transition-all"
                 >
                     <FaTelegramPlane className="text-2xl" />
-                </Link>
+                </a>
 
-                <Link
+                <a
                     href="mailto:saeidshojaei71@gmail.com"
                     className="hover:text-green transition-all"
                 >
                     <BiLogoGmail className="text-2xl" />
-                </Link>
+                </a>
             </div>
         </aside>
     );

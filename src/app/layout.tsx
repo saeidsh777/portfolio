@@ -4,6 +4,7 @@ import './globals.css';
 import Header from '../components/modules/Header/Header';
 import Aside from '../components/modules/Aside/Aside';
 import MyImage from '@/components/modules/MyImage/MyImage';
+import Footer from '@/components/modules/Footer/Footer';
 
 const outfit = Outfit({
     variable: '--font-outfit-sans',
@@ -68,7 +69,7 @@ export default function RootLayout({ children }: LayoutProps<'/'>) {
     return (
         <html
             lang="en"
-            className={`${outfit.variable} ${outfit.className} antialiased`}
+            className={`${outfit.variable} ${outfit.className} antialiased scroll-smooth`}
             // data-theme="dark"
         >
             <body cz-shortcut-listen="true">
@@ -80,6 +81,8 @@ export default function RootLayout({ children }: LayoutProps<'/'>) {
                     <div className="lg:grid lg:grid-cols-3 lg:h-[calc(100dvh-90px)] w-full">
                         <div className="col-span-2 h-auto overflow-y-auto">
                             {children}
+
+                            <Footer />
                         </div>
 
                         <MyImage />

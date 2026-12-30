@@ -10,9 +10,6 @@ export default function Navbar() {
                 <li>
                     <NavLink href="/projects" title="PROJECTS" />
                 </li>
-                <li>
-                    <NavLink href="/contact" title="CONTACT" />
-                </li>
             </ul>
         </nav>
     );

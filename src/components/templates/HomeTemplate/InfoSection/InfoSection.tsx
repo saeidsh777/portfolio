@@ -2,7 +2,7 @@ import { Quote } from 'lucide-react';
 
 export default function InfoSection() {
     return (
-        <section className="mt-16">
+        <section className="mt-16" id="about">
             <h2 className="text-[clamp(1.5rem,3vw+.1rem,2.3rem)] font-extrabold text-center tracking-wide">
                 I’m Web Developer based in <br /> TEHRAN / IRAN
             </h2>

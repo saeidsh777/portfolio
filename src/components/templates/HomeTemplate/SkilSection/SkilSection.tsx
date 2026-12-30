@@ -56,7 +56,9 @@ export const SKILLS: SkillItem[] = [
 
 export default function SkilSection() {
     return (
-        <section className="grid grid-cols-1 md:grid-cols-2 gap-5 max-w-4xl mx-auto">
+        <section
+            className="grid grid-cols-1 md:grid-cols-2 gap-5 max-w-4xl mx-auto"
+        >
             {SKILLS.map(skill => (
                 <SkillBox
                     key={skill.id}

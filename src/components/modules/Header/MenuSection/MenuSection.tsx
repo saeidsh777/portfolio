@@ -17,7 +17,7 @@ export default function MenuSection() {
             </Link>
 
             <button
-                className="lg:hidden cursor-pointer px-4"
+                className="lg:hidden cursor-pointer px-4 text-foreground"
                 onClick={() => {
                     setShowMenu(true);
                 }}
