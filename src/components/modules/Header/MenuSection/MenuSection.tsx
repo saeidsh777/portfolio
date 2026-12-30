@@ -11,7 +11,7 @@ export default function MenuSection() {
         <div className="h-full flex justify-center items-center gap-3">
             <Link
                 className="size-22.5 bg-background-dark hidden lg:flex justify-center items-center text-white"
-                href="/contact"
+                href="/"
             >
                 <UserRound className="size-12" />
             </Link>
