@@ -50,19 +50,6 @@ export const metadata: Metadata = {
             },
         ],
     },
-
-    // twitter: {
-    //     card: 'summary_large_image',
-    //     title: 'Saeid Shojaei | Next.js Developer',
-    //     description:
-    //         'Portfolio, projects, and work by Saeid Shojaei, a Next.js developer.',
-    //     images: ['/images/og-image.png'],
-    // },
-
-    // robots: {
-    //     index: true,
-    //     follow: true,
-    // },
 };
 
 export default function RootLayout({ children }: LayoutProps<'/'>) {
