@@ -70,6 +70,7 @@ export default function RootLayout({ children }: LayoutProps<'/'>) {
         <html
             lang="en"
             className={`${outfit.variable} ${outfit.className} antialiased scroll-smooth`}
+            data-scroll-behavior="smooth"
             // data-theme="dark"
         >
             <body cz-shortcut-listen="true">
