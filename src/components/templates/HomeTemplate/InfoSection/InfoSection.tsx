@@ -12,12 +12,9 @@ export default function InfoSection() {
             </div>
 
             <p className="text-center mx-auto max-w-xl mt-8 text-zinc-600">
-                I am a passionate and strong focus on creating exceptional user
-                experiences. I trying on transforming complex ideas into
-                intuitive and visually appealing designs. With a keen eye for
-                detail and a user-centered approach, I strive to deliver
-                impactful solutions that engage and delight users. Let&apos;s
-                collaborate to bring your digital products to life!
+                I'm a Frontend Developer specializing in React, Next.js, and TypeScript. I focus on building modern, responsive, and user-friendly web applications.
+I enjoy turning complex ideas into intuitive digital experiences, writing maintainable code, and solving real-world development challenges.
+I'm always looking to improve my skills and collaborate with teams on meaningful products.
             </p>
         </section>
     );
