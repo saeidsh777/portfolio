@@ -10,6 +10,7 @@ export default function MyImage() {
                 width={500}
                 draggable={false}
                 className="size-full object-cover "
+                preload
             />
         </section>
     );
